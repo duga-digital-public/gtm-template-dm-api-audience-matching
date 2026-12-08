@@ -1,0 +1,5 @@
+homepage: "https://dugadigital.com"
+documentation: "https://github.com/duga-digital-public/gtm-template-dm-api-audience-matching#readme"
+versions:
+  - sha: 717c8d8327e7b9af039b7e8e55635fe00785def6
+    changeNotes: Initial release.
